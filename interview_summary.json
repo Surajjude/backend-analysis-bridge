@@ -1,0 +1,9 @@
+{
+  "total_frames": 48,
+  "averages": {
+    "confidence": 0.36,
+    "nervousness": 0.09,
+    "neutral": 0.55
+  },
+  "verdict": "The user maintained a professional baseline."
+}
